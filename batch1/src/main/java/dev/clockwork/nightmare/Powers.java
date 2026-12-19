@@ -249,7 +249,7 @@ public final class Powers {
         }
         Vec3 v = q.peekFirst();
         sl.sendParticles(ParticleTypes.REVERSE_PORTAL, hit.getX(), hit.getY() + 1, hit.getZ(), 30, 0.4, 0.8, 0.4, 0.2);
-        hit.randomTeleport(v.x, v.y, v.z, false);
+       hit.setPos(v.x, v.y, v.z);
         q.clear();
         return true;
     }
