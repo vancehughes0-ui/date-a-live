@@ -14,6 +14,13 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.8.0
+      - name: Merge upload batches
+        run: |
+          if [ -d batch1 ]; then
+            for b in batch2 batch3 batch4; do
+              if [ -d "$b/src" ]; then cp -r "$b/src/." batch1/src/; fi
+            done
+          fi
       - name: Build
         run: |
           DIR=$(dirname "$(find . -name settings.gradle | head -1)")
