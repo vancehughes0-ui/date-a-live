@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "clockwork_nightmare",
+  "version": "${version}",
+  "name": "Clockwork Nightmare",
+  "description": "A time-spirit power-up. Wear the Midnight Hourglass, become the Hour Spirit, wield clock-numeral time bullets and a spectral clock at your back.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.clockwork.nightmare.ClockworkNightmare"],
+    "client": ["dev.clockwork.nightmare.client.ClockworkNightmareClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

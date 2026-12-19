@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GRG",
+  "OSO",
+  "GRG"
+ ],
+ "key": {
+  "G": "minecraft:gold_ingot",
+  "R": "minecraft:redstone",
+  "O": "minecraft:obsidian",
+  "S": "minecraft:slime_ball"
+ },
+ "result": {
+  "id": "clockwork_nightmare:mimic_core"
+ }
+}

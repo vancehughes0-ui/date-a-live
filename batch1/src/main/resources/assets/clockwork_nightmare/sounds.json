@@ -1,0 +1,114 @@
+{
+ "theme_time": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_time",
+    "stream": true
+   }
+  ]
+ },
+ "theme_frost": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_frost",
+    "stream": true
+   }
+  ]
+ },
+ "theme_ember": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_ember",
+    "stream": true
+   }
+  ]
+ },
+ "theme_gale": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_gale",
+    "stream": true
+   }
+  ]
+ },
+ "theme_storm": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_storm",
+    "stream": true
+   }
+  ]
+ },
+ "theme_song": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_song",
+    "stream": true
+   }
+  ]
+ },
+ "theme_shade": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_shade",
+    "stream": true
+   }
+  ]
+ },
+ "theme_radiance": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_radiance",
+    "stream": true
+   }
+  ]
+ },
+ "theme_gravity": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_gravity",
+    "stream": true
+   }
+  ]
+ },
+ "theme_mimic": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_mimic",
+    "stream": true
+   }
+  ]
+ },
+ "theme_terra": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_terra",
+    "stream": true
+   }
+  ]
+ },
+ "theme_warp": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_warp",
+    "stream": true
+   }
+  ]
+ },
+ "theme_life": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_life",
+    "stream": true
+   }
+  ]
+ },
+ "theme_keeper": {
+  "sounds": [
+   {
+    "name": "clockwork_nightmare:theme_keeper",
+    "stream": true
+   }
+  ]
+ }
+}
